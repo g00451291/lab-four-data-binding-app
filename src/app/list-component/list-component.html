@@ -1,0 +1,24 @@
+<h2>Presidents</h2>
+<ul>
+     <!-- *ngFor: loops through presidents array -->
+    <li *ngFor="let president of presidents">
+        {{president}}
+    </li>
+</ul>
+<ol>
+    <!-- @for: new Angular control flow with tracking -->
+    @for(president of presidents; track president){
+    <li>
+        {{president}}
+    </li>
+    }
+</ol>
+
+<ul>
+     <!-- @for: looping objects and displaying properties -->
+    @for(president of mypresidents; track president){
+    <li>
+        {{president.name}} {{president.term}}
+    </li>
+    }
+</ul>
